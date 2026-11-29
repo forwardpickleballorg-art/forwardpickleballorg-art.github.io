@@ -14,6 +14,10 @@ excerpt: "Book a pickleball lesson with Louie Kwan in Kanata and Ottawa — priv
   <p>
     <a class="button" href="https://book.squareup.com/appointments/4vbzvdrfpam3if/location/LD4FT05F46Q2D/services">Book online coaching — $27/hour, Saturdays 9–11 AM</a>
   </p>
+  <!-- Tuesday 3-Session Series booking link -->
+  <p>
+    <a class="button" href="/coaching/tuesday-3-session-series/">Book the Tuesday 3-Session Series — $85, Tuesdays 6–8 PM</a>
+  </p>
   <div class="contact-details">
     <p><strong>Email:</strong> <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     <p><strong>Location:</strong> {{ site.address }}</p>
