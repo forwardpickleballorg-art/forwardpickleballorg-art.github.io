@@ -86,9 +86,9 @@ excerpt: "Pickleball coaching in Kanata and Ottawa with Louie Kwan, Certified NC
     <h2>Tuesday 3-Session Series</h2>
     <p>
       Three Tuesday evenings in December &mdash; one hour of coaching and
-      one hour of games each night. Tuesdays, 6&ndash;8 p.m., starting in
-      December at our convenience, at &Eacute;cole &eacute;l&eacute;mentaire
-      publique Grande-Ourse in Kanata.
+      one hour of games each night. Tuesdays, 6&ndash;8 p.m., starting at
+      our convenience, at &Eacute;cole &eacute;l&eacute;mentaire publique
+      Grande-Ourse in Kanata.
       Level 3.4 and above, limited to 3 players. First session
       $25, then $30 each &mdash; $85 for all three.
     </p>
