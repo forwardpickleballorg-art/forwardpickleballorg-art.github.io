@@ -145,20 +145,6 @@ excerpt: "Pickleball coaching in Kanata and Ottawa with Louie Kwan, Certified NC
   </div>
 
   <div class="program">
-    <h2>Watch on YouTube</h2>
-    <p>
-      See the coaching in action on the Forward Pickleball Org YouTube
-      channel.
-    </p>
-    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: .75rem;">
-      <iframe src="https://www.youtube-nocookie.com/embed/VTby-5B8qPQ" title="Forward Pickleball Org on YouTube" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
-    </div>
-    <p>
-      <a href="https://www.youtube.com/@FPB-drive1" target="_blank" rel="noopener">Subscribe on YouTube &rarr;</a>
-    </p>
-  </div>
-
-  <div class="program">
     <h2>Christmas &amp; Birthday Gift &mdash; Online Coaching</h2>
     <p>
       Give online coaching as a Christmas or birthday gift: 3 hours for
