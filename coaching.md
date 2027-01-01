@@ -57,7 +57,7 @@ excerpt: "Pickleball coaching in Kanata and Ottawa with Louie Kwan, Certified NC
       with reps, not just theory.
     </p>
     <p>
-      <a href="{{ '/coaching/kpc-clinic/' | relative_url }}">📅 KPC Clinic &rarr;</a>
+      <a href="{{ '/coaching/kpc-clinic/' | relative_url }}">Clinic with KPC <img src="/assets/images/clinic-calendar-2027.svg" alt="Spring 2027" style="height: 1.35em; width: auto; vertical-align: -0.35em;"> &rarr;</a>
     </p>
   </div>
 

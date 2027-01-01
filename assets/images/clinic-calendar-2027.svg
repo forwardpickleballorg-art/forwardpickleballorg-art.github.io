@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Spring 2027">
+  <rect x="6" y="10" width="60" height="56" rx="8" fill="#ffffff" stroke="#3F7D5C" stroke-width="3"/>
+  <path d="M6 18 a8 8 0 0 1 8-8 h44 a8 8 0 0 1 8 8 v10 H6 Z" fill="#3F7D5C"/>
+  <rect x="18" y="4" width="6" height="14" rx="3" fill="#2c5a42"/>
+  <rect x="48" y="4" width="6" height="14" rx="3" fill="#2c5a42"/>
+  <text x="36" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#3F7D5C">SPRING</text>
+  <text x="36" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#1f2a22">2027</text>
+</svg>

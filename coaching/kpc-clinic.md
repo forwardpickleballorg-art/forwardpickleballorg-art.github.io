@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "KPC Clinic"
+title: "Clinic with KPC"
 permalink: /coaching/kpc-clinic/
-excerpt: "KPC Clinic — small-group pickleball clinic sessions at Kanata Pickleball Club in Kanata, Ottawa. Drill-based training, strategy, and point play."
+excerpt: "Clinic with KPC — Spring 2027 — small-group pickleball clinic sessions at Kanata Pickleball Club in Kanata, Ottawa. Drill-based training, strategy, and point play."
 ---
 <section class="wrap section-narrow">
-  <h1>📅 KPC Clinic</h1>
-  <p class="lead">Group clinic sessions at Kanata Pickleball Club, right here in Kanata.</p>
+  <h1>Clinic with KPC <img src="/assets/images/clinic-calendar-2027.svg" alt="Spring 2027" style="height: 1.35em; width: auto; vertical-align: -0.35em;"></h1>
+  <p class="lead">Group clinic sessions at Kanata Pickleball Club, right here in Kanata &mdash; Spring 2027.</p>
 
   <div class="program">
     <h2>What it is</h2>
