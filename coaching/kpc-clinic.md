@@ -6,7 +6,7 @@ excerpt: "Clinic with KPC — Spring 2027 — small-group pickleball clinic sess
 ---
 <section class="wrap section-narrow">
   <h1>Clinic with KPC <img src="/assets/images/clinic-calendar-2027.svg" alt="Spring 2027" style="height: 1.35em; width: auto; vertical-align: -0.35em;"></h1>
-  <p class="lead">Group clinic sessions at Kanata Pickleball Club, right here in Kanata &mdash; Spring 2027.</p>
+  <p class="lead">Group clinic sessions with Kanata Pickleball Club &mdash; Spring 2027.</p>
 
   <div class="program">
     <h2>What it is</h2>
