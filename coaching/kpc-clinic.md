@@ -12,6 +12,8 @@ excerpt: "Clinic with KPC — Spring 2027 — small-group pickleball clinic sess
     <h2>What it is</h2>
     <p>
       Each session has one focus. Drills with demo and purpose, grounded in modern body mechanics &mdash; then point play to test it. You leave with reps, not theory.
+    </p>
+  </div>
 
   <div class="cta-inline">
     <a class="button" href="https://forwardpickleball.org/apps/clinic/">Book your spot</a>
