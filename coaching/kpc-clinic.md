@@ -11,12 +11,7 @@ excerpt: "Clinic with KPC — Spring 2027 — small-group pickleball clinic sess
   <div class="program">
     <h2>What it is</h2>
     <p>
-      Small-group sessions built around a single theme: third-shot drops,
-      doubles positioning, or defending against a fast hands battle.
-      Clinics mix live drilling with point play so you leave with reps,
-      not just theory &mdash; deliberate drills, zero wasted rallies.
-    </p>
-  </div>
+      Each session has one focus. Drills with demo and purpose, grounded in modern body mechanics &mdash; then point play to test it. You leave with reps, not theory.
 
   <div class="cta-inline">
     <a class="button" href="https://forwardpickleball.org/apps/clinic/">Book your spot</a>
