@@ -11,7 +11,7 @@ excerpt: "Clinic with KPC — Spring 2027 — small-group pickleball clinic sess
   <div class="program">
     <h2>What it is</h2>
     <p>
-      Each session has one focus. Drills with demo and purpose, grounded in modern body mechanics &mdash; then point play to test it. You leave with reps, not theory.
+      Each session has one focus. Drills with demo and purpose, grounded in modern body mechanics &mdash; then point play to test it. You don't just learn it. You own it.
     </p>
   </div>
 
